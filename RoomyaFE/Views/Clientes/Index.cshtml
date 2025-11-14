@@ -1,0 +1,43 @@
+@model IEnumerable<Cliente>
+
+@{
+    ViewData["Title"] = "Clientes";
+}
+
+<h2>Clientes</h2>
+
+<p>
+    <a asp-controller="Auth" asp-action="Logout">Cerrar sesión</a>
+</p>
+
+<table class="table" border="1" cellpadding="6">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Cédula</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Teléfono</th>
+            <th>Email</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model ?? Enumerable.Empty<Cliente>())
+        {
+            <tr>
+                <td>@c.IdCliente</td>
+                <td>@c.Cedula</td>
+                <td>@c.Nombre</td>
+                <td>@c.Apellido</td>
+                <td>@c.Telefono</td>
+                <td>@c.Email</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@c.IdCliente">Ver</a> |
+                    <a asp-action="Edit" asp-route-id="@c.IdCliente">Editar</a> |
+                    <a asp-action="Delete" asp-route-id="@c.IdCliente">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

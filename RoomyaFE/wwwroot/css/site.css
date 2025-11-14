@@ -1,0 +1,159 @@
+/* Colores base */
+:root {
+    --roomya-gold: #d4af37;
+    --roomya-gold-soft: #f4e3a1;
+    --roomya-black: #0b0c10;
+    --roomya-gray-dark: #15171e;
+    --roomya-gray: #2b2f3a;
+    --roomya-w: #f8f9fa;
+}
+
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #202434 0, #050509 55%);
+    color: var(--roomya-white);
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Navbar */
+.navbar-roomya {
+    background: linear-gradient(90deg, #050509, #171923);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+    .navbar-roomya .navbar-brand {
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--roomya-gold) !important;
+        text-transform: uppercase;
+    }
+
+    .navbar-roomya .nav-link {
+        color: #e5e5e5 !important;
+        font-weight: 500;
+        margin-right: 0.5rem;
+    }
+
+        .navbar-roomya .nav-link:hover,
+        .navbar-roomya .nav-link.active {
+            color: var(--roomya-gold-soft) !important;
+        }
+
+    /* Texto de usuario en navbar */
+    .navbar-roomya .navbar-text {
+        color: #cccccc;
+        font-size: 0.9rem;
+    }
+
+.text-gold {
+    color: var(--roomya-gold) !important;
+}
+
+/* HERO (portada) */
+.hero-roomya {
+    position: relative;
+    min-height: 60vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 4rem 1.5rem;
+    overflow: hidden;
+    background-image: url('/img/habitacion-bosque.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+    /* Capa oscura encima de la imagen */
+    .hero-roomya::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at top, rgba(0,0,0,0.1), rgba(0,0,0,0.75));
+    }
+
+/* Contenido del hero */
+.hero-roomya-content {
+    position: relative;
+    max-width: 650px;
+    z-index: 2;
+}
+
+.hero-roomya-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.hero-roomya-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #f0f0f0;
+}
+
+.hero-roomya-badge {
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    border-radius: 999px;
+    padding: 0.35rem 1rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--roomya-gold-soft);
+    margin-bottom: 1rem;
+}
+
+/* Botón dorado */
+.btn-roomya-gold {
+    background: linear-gradient(135deg, #e0c069, #d4af37);
+    border: none;
+    color: #111;
+    font-weight: 600;
+    padding-inline: 1.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.45);
+}
+
+    .btn-roomya-gold:hover {
+        background: linear-gradient(135deg, #f2d889, #ebc85a);
+        color: #111;
+    }
+
+/* Contenedor principal */
+.main-shell {
+    padding: 2rem 1rem 4rem 1rem;
+}
+
+.card-roomya {
+    background: linear-gradient(145deg, #12131b, #191b24);
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow: 0 1rem 2rem rgba(0,0,0,0.6);
+    padding: 1.5rem 1.75rem;
+}
+
+/* Tablas */
+.table-roomya {
+    color: var(--roomya-white);
+}
+
+    .table-roomya thead {
+        background: linear-gradient(90deg, #15171f, #252839);
+        color: var(--roomya-gold-soft);
+    }
+
+    .table-roomya tbody tr:hover {
+        background-color: rgba(255, 255, 255, 0.03);
+    }
+
+/* Footer */
+.footer-roomya {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    margin-top: 2rem;
+    padding: 1rem 0;
+    color: #999;
+    font-size: 0.85rem;
+}

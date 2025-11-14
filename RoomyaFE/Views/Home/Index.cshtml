@@ -1,0 +1,10 @@
+
+@{
+    ViewData["Title"] = "Inicio";
+}
+<h2>Bienvenido a nuestro Sistema de Reservas "Roomya" </h2>
+<p>Usa el menú para navegar.</p>
+@if (!(User?.Identity?.IsAuthenticated ?? false))
+{
+    <p><a asp-controller="Auth" asp-action="Login">Iniciar sesión</a></p>
+}

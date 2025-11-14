@@ -1,0 +1,11 @@
+
+@model RoomyaFE.Models.Cliente
+<h2>Eliminar cliente</h2>
+<div>
+    <p>¿Seguro que desea eliminar a <strong>@Model.Nombre @Model.Apellido</strong>?</p>
+</div>
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="IdCliente" />
+    <button type="submit">Eliminar</button>
+    <a asp-action="Index">Cancelar</a>
+</form>

@@ -1,0 +1,17 @@
+
+@model RoomyaFE.Models.Auth.LoginViewModel
+<h2>Iniciar sesión</h2>
+<form asp-action="Login" method="post">
+    <div>
+        <label asp-for="Usuario"></label>
+        <input asp-for="Usuario" />
+        <span asp-validation-for="Usuario"></span>
+    </div>
+    <div>
+        <label asp-for="Clave"></label>
+        <input asp-for="Clave" type="password" />
+        <span asp-validation-for="Clave"></span>
+    </div>
+    <button type="submit">Entrar</button>
+</form>
+<div asp-validation-summary="All"></div>

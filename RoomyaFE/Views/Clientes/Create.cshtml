@@ -1,0 +1,12 @@
+
+@model RoomyaFE.Models.Cliente
+<h2>Nuevo cliente</h2>
+<form asp-action="Create" method="post">
+    <div><label>Cédula</label><input asp-for="Cedula" /></div>
+    <div><label>Nombre</label><input asp-for="Nombre" /></div>
+    <div><label>Apellido</label><input asp-for="Apellido" /></div>
+    <div><label>Teléfono</label><input asp-for="Telefono" /></div>
+    <div><label>Email</label><input asp-for="Email" /></div>
+    <button type="submit">Guardar</button>
+    <a asp-action="Index">Volver</a>
+</form>
